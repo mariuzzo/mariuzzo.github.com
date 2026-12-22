@@ -20,7 +20,7 @@
     "preview": "vite preview",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "generate-og": "tsx ./scripts/generate-og-images.ts",
-    "deploy": "npm run build && gh-pages -d build -b gh-pages",
+    "deploy": "npm run build && gh-pages -d build -b gh-pages -t",
     "prepare": "husky",
     "new-post": "tsx ./scripts/new-post.ts"
   },
