@@ -1,4 +1,4 @@
-import{B as e,_ as t,h as n,j as r}from"../chunks/qyKhnsHF.js";import"../chunks/BYVSCVpX.js";import{t as i}from"../chunks/D7gSiyDj.js";var a=t(`<!> <h1 class="page-title">About Mariuzzo</h1> <div class="prose"><p>Hey there! I'm <strong>Rubens Mariuzzo</strong>, a software developer,
+import{V as e,_ as t,h as n,w as r}from"../chunks/DFOxdrXo.js";import"../chunks/lBj6uMJp.js";import{t as i}from"../chunks/DrFKuE9h.js";var a=t(`<!> <h1 class="page-title">About Mariuzzo</h1> <div class="prose"><p>Hey there! I'm <strong>Rubens Mariuzzo</strong>, a software developer,
     husband and volunteer.</p> <p>I was born in <em>Lausanne, Switzerland</em> in 1986. Since 1998 I have been
     living in <em>Santo Domingo</em> where I started to volunteer as a <a href="https://jw.org/">Jehovah's Witness</a> and got a bachelor degree on
     electronics at <a href="https://ipl.edu.do/">IPL</a>.</p> <p>I'm currently working at <a href="https://x-team.com/">X-Team</a> as a full
